@@ -1,5 +1,7 @@
 # Clockwork Post: Music Box Seasons · 《发条邮差：四季八音盒》
 
+[![Stars](https://img.shields.io/github/stars/yuanquanlink/clockwork-post?style=flat-square&color=f59e0b)](https://github.com/yuanquanlink/clockwork-post/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE) [![Issues](https://img.shields.io/github/issues/yuanquanlink/clockwork-post?style=flat-square&color=3b82f6)](https://github.com/yuanquanlink/clockwork-post/issues) [![Godot 4.8](https://img.shields.io/badge/Godot-4.8-478CBF?style=flat-square&logo=godotengine&logoColor=white)](https://godotengine.org/)
+
 > A 100% original, cozy arcade-racing indie game built from scratch in **Godot 4.8** — featuring procedural music-box audio, 3-tier drifting, and HD postcard exports.
 
 ![Clockwork Post Postcard](exports/postcard-2026-12-22T09-11-43.png)
