@@ -19,7 +19,7 @@
 - **美术视觉语言 — 极简积木玩具城**：圆润倒角积木、暖光微缩比例、柔和景深与雪花氛围。
 - **灵魂材质 — 发条木制八音盒**：整座小镇就是一只巨大的胡桃木 + 黄铜机械八音盒，发条钥匙会随节奏转动，终点把礼物亲手装上底座，生成一张可保存的高清纪念明信片。
 
-## 当前可玩版本：M1 垂直切片（冬章 · 雪夜八音盒）
+## 当前可玩版本：v2.0.0（冬章 · 雪夜八音盒；由 M1 垂直切片演进而来）
 
 - **三种游玩模式**：
   - **正式赛场（3 圈仪式 · 6 位发条邮差）**：`1 圈唤乐`（吃 6 枚音符唤醒八音盒）→ `2 圈冰门`（穿 3 道脉动蓝门）→ `3 圈送礼`（车尾金丝带串礼物回家，撞墙会掉可接回）。
@@ -49,3 +49,16 @@
 
 - 立项与设计书：[docs/GAME_DESIGN.md](docs/GAME_DESIGN.md)
 - 自动化验证与晨间交付报告：[docs/MORNING_REPORT.md](docs/MORNING_REPORT.md)
+
+## 开发历程
+
+- [完整开发历程（M1 → v2.0.0）](docs/development-history.md)
+- [游戏设计文档](docs/design/game-design.md)
+- [M1 晨间交付与自动化验证（摘要）](docs/verification/m1-morning-report.md)
+- 特色模块：[发条邮差群像](docs/parts/clockwork-couriers.md) · [三档漂移与雪橇狂欢](docs/parts/drift-and-sleigh-rush.md) · [三圈仪式](docs/parts/three-lap-ritual.md) · [程序合成八音盒音频](docs/parts/procedural-audio-engine.md) · [明信片导出（1560×845）](docs/parts/postcard-export.md)
+- 历史截图：[`docs/history-assets/`](docs/history-assets/)（注：9 张游戏画面截图对应 v2.0 实机，M1 凌晨画面未单独保留）
+
+## 版本与说明
+
+- 当前 Release：[`v2.0.0`](https://github.com/yuanquanlink/clockwork-post/releases/tag/v2.0.0)，变更记录见 [CHANGELOG.md](CHANGELOG.md)。
+- 纪念明信片实际导出尺寸为 **`1560×845`**（早期设计书注释曾写 1560×900，以实际导出为准）。
